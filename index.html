@@ -11,6 +11,7 @@
 <meta property="og:description" content="Un solo proveedor para toda tu cocina: frutas, verduras, congelados y abarrotes, con reparto diario en Santiago.">
 <meta property="og:url" content="https://andaysale.cl/"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Anda & Sale","legalName":"Andaysale SpA","description":"Distribuidora de alimentos para hoteles, restaurantes, casinos e institutos en Santiago. Frutas, verduras, congelados y abarrotes con reparto diario.","url":"https://andaysale.cl/","telephone":"+56956939179","email":"info@andaysale.cl","priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"Rengo 736","addressLocality":"Ñuñoa","addressRegion":"Región Metropolitana","addressCountry":"CL"},"areaServed":[{"@type":"City","name":"Ñuñoa"},{"@type":"City","name":"Providencia"},{"@type":"City","name":"Las Condes"},{"@type":"City","name":"Vitacura"},{"@type":"City","name":"La Reina"},{"@type":"City","name":"Macul"},{"@type":"City","name":"Santiago"}],"sameAs":["https://instagram.com/andaysale_home","https://www.facebook.com/Andaysale-verduras-en-Tu-Casa-305388006645462"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿A quién le venden?","acceptedAnswer":{"@type":"Answer","text":"Somos proveedor para el rubro HORECA: restaurantes, hoteles, casinos, institutos y banquetería en Santiago. No vendemos a casas particulares."}},{"@type":"Question","name":"¿A qué comunas reparten?","acceptedAnswer":{"@type":"Answer","text":"Ñuñoa, Providencia, Las Condes, Vitacura, La Reina, Macul y Santiago Centro. Si tu comuna no está, escríbenos y lo vemos."}},{"@type":"Question","name":"¿Cuándo llega mi pedido?","acceptedAnswer":{"@type":"Answer","text":"Reparto al día siguiente: pides hoy y recibes mañana, en el horario que le sirve a tu cocina."}},{"@type":"Question","name":"¿Emiten factura y dan crédito?","acceptedAnswer":{"@type":"Answer","text":"Sí. Facturamos al día, con opción de contado o crédito según tu convenio."}},{"@type":"Question","name":"¿Qué productos tienen?","acceptedAnswer":{"@type":"Answer","text":"Frutas, verduras, verde y porcionados, congelados, abarrotes, especias y aseo. Más de 335 productos en un solo pedido."}},{"@type":"Question","name":"¿Cómo hago mi primer pedido?","acceptedAnswer":{"@type":"Answer","text":"Escríbenos por WhatsApp y te creamos la cuenta. Luego ingresas con tu RUT y clave y pides online."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -61,7 +62,12 @@
   .burger .ic{width:28px;height:28px}
 
   /* ===== Hero ===== */
-  .hero{position:relative;background:linear-gradient(135deg,var(--azul) 0%,var(--azul-osc) 100%);color:#fff;overflow:hidden}
+  .hero{position:relative;background-image:linear-gradient(100deg,rgba(26,65,102,.72) 0%,rgba(26,65,102,.46) 36%,rgba(26,65,102,.12) 60%,rgba(26,65,102,0) 100%),url(hero.jpg);background-size:cover;background-position:center;color:#fff;overflow:hidden}
+  .hero::after{display:none}
+  .hero .wrap{display:block}
+  .hero .wrap>div:first-child{max-width:620px}
+  .heroCard{display:none}
+  @media(max-width:700px){.hero{background-image:linear-gradient(180deg,rgba(26,65,102,.92),rgba(26,65,102,.78) 60%,rgba(26,65,102,.86)),url(hero.jpg)}}
   .hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
     background:radial-gradient(circle,rgba(140,198,63,.28),transparent 70%)}
   .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;
@@ -105,6 +111,30 @@
   .audcard h3{color:var(--azul-osc);font-size:1.15rem;margin:0 0 6px}
   .audcard p{color:var(--gris);margin:0 0 12px;font-size:.95rem}
   .audcard .more{color:var(--lima-txt);font-weight:600;font-size:.9rem;display:inline-flex;align-items:center;gap:6px}
+  .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .catcard{border-radius:18px;padding:28px 20px;text-align:center;border:1px solid rgba(0,0,0,.04);transition:.15s;display:block}
+  .catcard:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+  .catcard .ill{width:76px;height:76px;margin:0 auto 14px}
+  .catcard h3{font-size:1.12rem;color:var(--azul-osc);margin:0 0 4px}
+  .catcard p{margin:0;color:var(--gris);font-size:.86rem}
+  @media(max-width:820px){.cats{grid-template-columns:1fr 1fr}}
+  .pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .paso{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:28px 24px;position:relative;box-shadow:var(--sombra)}
+  .paso .num{width:42px;height:42px;border-radius:50%;background:var(--azul);color:#fff;font-family:'Poppins';font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;font-size:1.1rem}
+  .paso .pill-ic{width:30px;height:30px;color:var(--lima-txt);position:absolute;top:28px;right:24px}
+  .paso h3{color:var(--azul-osc);font-size:1.1rem;margin:0 0 6px}
+  .paso p{margin:0;color:var(--gris);font-size:.95rem}
+  @media(max-width:820px){.pasos{grid-template-columns:1fr}}
+  .faq{max-width:820px;margin:0 auto}
+  .faq details{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:2px 22px;margin-bottom:12px;box-shadow:var(--sombra)}
+  .faq summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;color:var(--azul-osc);font-size:1.05rem;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .chev{width:20px;height:20px;color:var(--lima-txt);transition:.2s;flex:none}
+  .faq details[open] summary .chev{transform:rotate(180deg)}
+  .faq .a{padding:0 0 20px;color:var(--gris);font-size:.98rem;line-height:1.65}
+  .qsimg{width:100%;border-radius:14px;margin-bottom:16px;display:block;box-shadow:var(--sombra)}
+  .banda{position:relative;min-height:350px;background-image:linear-gradient(90deg,rgba(26,65,102,.82),rgba(26,65,102,.45) 55%,rgba(26,65,102,.3)),url(bodega.jpg);background-size:cover;background-position:center;display:flex;align-items:center}
+  @media(max-width:700px){.banda{min-height:300px;background-image:linear-gradient(180deg,rgba(26,65,102,.86),rgba(26,65,102,.62)),url(bodega.jpg)}}
   @media(max-width:800px){.audgrid{grid-template-columns:1fr}}
 
   /* ===== Section base ===== */
@@ -363,6 +393,7 @@
       </div>
     </div>
     <div class="qsart">
+      <img class="qsimg" src="equipo.jpg" alt="Equipo de Anda & Sale en bodega">
       <div class="stat"><div class="si"><svg class="ic" viewBox="0 0 24 24" style="width:22px;height:22px"><path d="M3 3h2l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="19" cy="21" r="1"/></svg></div><div><b>+335</b><small>productos en catálogo</small></div></div>
       <div class="stat"><div class="si"><svg class="ic" viewBox="0 0 24 24" style="width:22px;height:22px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>24 h</b><small>del pedido a tu cocina</small></div></div>
       <div class="stat"><div class="si"><svg class="ic" viewBox="0 0 24 24" style="width:22px;height:22px"><path d="M12 2a9 9 0 0 1 9 9c0 6-9 11-9 11S3 17 3 11a9 9 0 0 1 9-9Z"/><circle cx="12" cy="11" r="2.5"/></svg></div><div><b>7 comunas</b><small>de cobertura en Santiago</small></div></div>
@@ -385,6 +416,53 @@
         <span class="vtext">Ver nuestro video corporativo</span>
       </div>
     </a>
+  </div>
+</section>
+
+<!-- ===================== BANDA OPERACIÓN ===================== -->
+<section class="banda" aria-label="Nuestra operación">
+  <div class="wrap" style="position:relative;z-index:2">
+    <div style="max-width:620px">
+      <h2 style="color:#fff;font-size:1.95rem;margin:0 0 10px">Compramos, seleccionamos y despachamos todos los días</h2>
+      <p style="color:#dbe8f3;font-size:1.06rem;margin:0">Reparto propio y control de calidad en cada caja, para que a tu cocina llegue siempre lo mejor.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CATEGORÍAS ===================== -->
+<section class="pad">
+  <div class="wrap">
+    <div class="shead">
+      <span class="k">Lo que distribuimos</span>
+      <h2>Todo para tu cocina, en un solo lugar</h2>
+      <p>Frescos, congelados y no perecibles — frescura garantizada y variedad para cualquier carta.</p>
+    </div>
+    <div class="cats">
+      <a class="catcard" href="#precios" style="background:#FDEDE9">
+        <div class="ill"><svg viewBox="0 0 72 72" fill="none"><path d="M46 24c10 0 17 8 17 18 0 13-9 22-16 22-3 0-5-2-11-2s-8 2-11 2c-7 0-16-9-16-22 0-10 7-18 17-18 5 0 8 2 10 2s5-2 10-2Z" fill="#E4572E"/><path d="M36 25c-3-8 2-15 11-16-1 9-4 15-11 16Z" fill="#5FA02C"/><rect x="34" y="13" width="4" height="12" rx="2" fill="#7A4B2B"/></svg></div>
+        <h3>Frutas</h3><p>De estación, directo de La Vega</p>
+      </a>
+      <a class="catcard" href="#precios" style="background:#FBE9EC">
+        <div class="ill"><svg viewBox="0 0 72 72" fill="none"><circle cx="36" cy="44" r="23" fill="#D1495B"/><path d="M36 16c2 4 5 6 10 6-2 4-2 7 0 11-5-1-8 0-10 4-2-4-5-5-10-4 2-4 2-7 0-11 5 0 8-2 10-6Z" fill="#5FA02C"/><ellipse cx="28" cy="40" rx="4" ry="7" fill="#fff" opacity=".25"/></svg></div>
+        <h3>Verduras</h3><p>Seleccionadas a mano cada día</p>
+      </a>
+      <a class="catcard" href="#precios" style="background:#EEF6E4">
+        <div class="ill"><svg viewBox="0 0 72 72" fill="none"><path d="M14 56C14 32 32 16 58 14 58 40 42 58 20 58c-3 0-5 0-6-2Z" fill="#8CC63F"/><path d="M20 54C28 40 40 28 54 20" stroke="#5FA02C" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <h3>Verde y porcionado</h3><p>Hojas, hierbas y preelaborados</p>
+      </a>
+      <a class="catcard" href="#precios" style="background:#E7F1FA">
+        <div class="ill"><svg viewBox="0 0 72 72" fill="none" stroke="#2E86C1" stroke-width="3" stroke-linecap="round"><path d="M36 10v52M15 23l42 26M57 23 15 49"/><path d="M36 18l-6 5M36 18l6 5M36 54l-6-5M36 54l6 5M20 27l-1 7M20 27l7 1M52 45l1-7M52 45l-7-1M52 27l1 7M52 27l-7 1M20 45l-1-7M20 45l7-1"/></svg></div>
+        <h3>Congelados</h3><p>Papas, berries, mariscos y más</p>
+      </a>
+      <a class="catcard" href="#precios" style="background:#FBF0DC">
+        <div class="ill"><svg viewBox="0 0 72 72" fill="none"><rect x="20" y="24" width="32" height="38" rx="6" fill="#C8872B"/><rect x="24" y="34" width="24" height="18" rx="3" fill="#F3DFBD"/><rect x="22" y="15" width="28" height="11" rx="3" fill="#A86E1F"/></svg></div>
+        <h3>Abarrotes</h3><p>Arroz, aceite, fideos, legumbres</p>
+      </a>
+      <a class="catcard" href="#precios" style="background:#E4F5F2">
+        <div class="ill"><svg viewBox="0 0 72 72" fill="none"><path d="M30 30h14a6 6 0 0 1 6 6v22a6 6 0 0 1-6 6H30a6 6 0 0 1-6-6V36a6 6 0 0 1 6-6Z" fill="#1AA89B"/><rect x="31" y="38" width="12" height="13" rx="2" fill="#D6F3EF"/><path d="M30 30v-6h8v6M38 24h11l5-6" stroke="#0E7A70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Aseo y especias</h3><p>Limpieza y condimentos para tu cocina</p>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -419,6 +497,37 @@
   </div>
 </section>
 
+<!-- ===================== CÓMO PEDIR ===================== -->
+<section class="pad" style="background:var(--fondo)">
+  <div class="wrap">
+    <div class="shead">
+      <span class="k">Cómo pedir</span>
+      <h2>Tu pedido en 3 pasos</h2>
+      <p>Simple y rápido, desde el computador o el teléfono.</p>
+    </div>
+    <div class="pasos">
+      <div class="paso">
+        <div class="num">1</div>
+        <svg class="ic pill-ic" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg>
+        <h3>Ingresa</h3>
+        <p>Entra con tu RUT y clave. ¿Aún no tienes cuenta? Te la creamos al tiro por WhatsApp.</p>
+      </div>
+      <div class="paso">
+        <div class="num">2</div>
+        <svg class="ic pill-ic" viewBox="0 0 24 24"><path d="M3 3h2l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="19" cy="21" r="1"/></svg>
+        <h3>Arma tu pedido</h3>
+        <p>Elige del catálogo, repite tu pedido habitual y agrega lo que necesites. Ves tu precio al instante.</p>
+      </div>
+      <div class="paso">
+        <div class="num">3</div>
+        <svg class="ic pill-ic" viewBox="0 0 24 24"><path d="M1 3h13v13H1zM14 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg>
+        <h3>Recibe al día siguiente</h3>
+        <p>Nosotros compramos, porcionamos y despachamos a tu cocina, con tu factura al día.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===================== COBERTURA ===================== -->
 <section class="pad" id="cobertura">
   <div class="wrap">
@@ -435,6 +544,24 @@
       <span class="com"><svg class="ic" viewBox="0 0 24 24"><path d="M12 2a9 9 0 0 1 9 9c0 6-9 11-9 11S3 17 3 11a9 9 0 0 1 9-9Z"/><circle cx="12" cy="11" r="2.5"/></svg> La Reina</span>
       <span class="com"><svg class="ic" viewBox="0 0 24 24"><path d="M12 2a9 9 0 0 1 9 9c0 6-9 11-9 11S3 17 3 11a9 9 0 0 1 9-9Z"/><circle cx="12" cy="11" r="2.5"/></svg> Macul</span>
       <span class="com"><svg class="ic" viewBox="0 0 24 24"><path d="M12 2a9 9 0 0 1 9 9c0 6-9 11-9 11S3 17 3 11a9 9 0 0 1 9-9Z"/><circle cx="12" cy="11" r="2.5"/></svg> Santiago Centro</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="pad" style="background:var(--fondo)">
+  <div class="wrap">
+    <div class="shead">
+      <span class="k">Preguntas frecuentes</span>
+      <h2>Lo que más nos consultan</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>¿A quién le venden? <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary><div class="a">Somos proveedor para el rubro HORECA: restaurantes, hoteles, casinos, institutos y servicios de banquetería en Santiago. Hoy no vendemos a casas particulares.</div></details>
+      <details><summary>¿A qué comunas reparten? <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary><div class="a">Ñuñoa, Providencia, Las Condes, Vitacura, La Reina, Macul y Santiago Centro. Si tu comuna no está, escríbenos por WhatsApp y lo vemos.</div></details>
+      <details><summary>¿Cuándo llega mi pedido? <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary><div class="a">Con reparto al día siguiente: pides hoy y recibes mañana, en el horario que le sirve a tu cocina.</div></details>
+      <details><summary>¿Emiten factura y dan crédito? <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary><div class="a">Sí. Facturamos al día, con opción de contado o crédito según tu convenio. Tu estado de cuenta siempre claro.</div></details>
+      <details><summary>¿Qué productos tienen? <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary><div class="a">Frutas, verduras, verde y porcionados, congelados, abarrotes, especias y aseo. Más de 335 productos, todo en un mismo pedido.</div></details>
+      <details><summary>¿Cómo hago mi primer pedido? <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary><div class="a">Escríbenos por WhatsApp y te creamos la cuenta. Luego ingresas con tu RUT y clave y pides online, cuando quieras.</div></details>
     </div>
   </div>
 </section>
